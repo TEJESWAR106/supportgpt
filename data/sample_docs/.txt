@@ -1,0 +1,11 @@
+# Refund Policy
+We offer full refunds within 30 days of purchase.
+To request a refund email support@company.com with your order number.
+
+# Shipping
+Standard shipping takes 5-7 business days.
+Express shipping takes 1-2 business days and costs $15.
+
+# Password Reset
+Go to login page and click "Forgot Password".
+Enter your email and you'll receive a reset link within 5 minutes.
